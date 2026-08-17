@@ -1,3 +1,5 @@
+
+
 # vibepin
 
 **Drop a pin on any UI, write what to change — your AI coding agent edits the source.**
@@ -20,6 +22,8 @@ via `vibepin init --agent <name>` or the MCP tools — any MCP-capable agent, re
 > 📖 Chinese quickstart: [GETTING_STARTED.md](GETTING_STARTED.md)
 
 ## Quick start
+
+Requires Node 18+ (`node -v`).
 
 ### A. Try it (bundled examples)
 
